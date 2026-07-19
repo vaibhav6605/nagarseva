@@ -1,0 +1,415 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\work\\hackathon\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=json"
+    ],
+    "configFile": "C:\\work\\hackathon\\playwright.config.js",
+    "rootDir": "C:/work/hackathon/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/work/hackathon/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/work/hackathon/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run dev",
+      "url": "http://localhost:5175",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "critical-features.spec.js",
+      "file": "critical-features.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "NagarSeva Critical Features",
+          "file": "critical-features.spec.js",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Test 1: Escalation Visibility - Verify 2+ complaints show Escalated status",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1980,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Starting Test 1: Escalation Visibility\n"
+                        },
+                        {
+                          "text": "Page loaded, checking for escalated complaints...\n"
+                        },
+                        {
+                          "text": "Found 40 occurrences of \"Escalated\"\n"
+                        },
+                        {
+                          "text": "✅ Test 1 Passed: Found 2+ escalated complaints\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T16:14:07.862Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bcd2345509a568339991-9c735f4a93d6ad150093",
+              "file": "critical-features.spec.js",
+              "line": 10,
+              "column": 3
+            },
+            {
+              "title": "Test 2: AI Classification - Verify urgency and department display on Report Form",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3883,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Starting Test 2: AI Classification\n"
+                        },
+                        {
+                          "text": "Available options: [\n  \u001b[32m''\u001b[39m,\n  \u001b[32m'Broken Infrastructure'\u001b[39m,\n  \u001b[32m'Illegal Dumping'\u001b[39m,\n  \u001b[32m'Unsafe Area'\u001b[39m,\n  \u001b[32m'Poor Lighting'\u001b[39m,\n  \u001b[32m'Encroachment'\u001b[39m,\n  \u001b[32m''\u001b[39m,\n  \u001b[32m'Malad'\u001b[39m,\n  \u001b[32m'Andheri'\u001b[39m,\n  \u001b[32m'Dadar'\u001b[39m,\n  \u001b[32m'Bandra'\u001b[39m,\n  \u001b[32m'Worli'\u001b[39m\n]\n"
+                        },
+                        {
+                          "text": "Checking for AI classification results...\n"
+                        },
+                        {
+                          "text": "Has urgency indicator: \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "Has department indicator: \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "✅ Test 2 Passed: AI classification results visible\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T16:14:09.989Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bcd2345509a568339991-0303c5882dd64b8e08a9",
+              "file": "critical-features.spec.js",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "Test 3: Heatmap Filtering - Verify color-coding and time-of-day filtering",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7608,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Starting Test 3: Heatmap Filtering\n"
+                        },
+                        {
+                          "text": "Page text includes: 🏛️ NagarSeva - Civic Grievance Platform\n\nEmpowering Citizens, Improving Cities\n\n🏘️ Report Issue\n📋 Track Complaints\n🗺️ Safety Heatmap\n🛣️ Safe Route\n📊 Ward Dashboard\nSafety Heatmap\n\nReal-time safety hotspots based on reported unsafe areas and poor lighting\n\nTime of Day: 18:00\n00:00\n06:00\n12:00\n18:00\n23:59\nCategory Filter\nAll Times\n☀️ Day (6-18)\n🌅 Evening (18-21)\n🌙 Night (21-6)\n\nSafety Legend:\n\nDay (Relatively Safe)\nEvening (Caution Advised)\nNight (High Risk)\n📍\n📍\n📍\n📍\n📍\n📍\n📍\n📍\n+−\nLeaf\n"
+                        },
+                        {
+                          "text": "Initial markers: 8\n"
+                        },
+                        {
+                          "text": "Found time slider, setting to 23 (night)...\n"
+                        },
+                        {
+                          "text": "Markers at hour 23 (filter=all): 8\n"
+                        },
+                        {
+                          "text": "Setting slider to 12 (day)...\n"
+                        },
+                        {
+                          "text": "Markers at hour 12 (filter=all): 8\n"
+                        },
+                        {
+                          "text": "Testing category filter buttons...\n"
+                        },
+                        {
+                          "text": "Found \"Day\" button, clicking...\n"
+                        },
+                        {
+                          "text": "Markers with \"Day\" filter (slider at 12): 8\n"
+                        },
+                        {
+                          "text": "Clicking \"All Times\" to reset...\n"
+                        },
+                        {
+                          "text": "Markers after reset to \"All Times\": 8\n"
+                        },
+                        {
+                          "text": "✅ Test 3 Passed: Heatmap filtering works\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T16:14:13.888Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bcd2345509a568339991-94adbd447f945c9ae6ae",
+              "file": "critical-features.spec.js",
+              "line": 123,
+              "column": 3
+            },
+            {
+              "title": "Test 4: Dashboard Charts - Verify real data metrics display",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2872,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Starting Test 4: Dashboard Charts\n"
+                        },
+                        {
+                          "text": "Dashboard content loaded, checking metrics...\n"
+                        },
+                        {
+                          "text": "Metric checks:\n"
+                        },
+                        {
+                          "text": "  Has Total (19): \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "  Has Resolution Rate (21.1%): \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "  Has Escalated (3): \u001b[33mtrue\u001b[39m\n"
+                        },
+                        {
+                          "text": "  Has Avg (60): \u001b[33mfalse\u001b[39m\n"
+                        },
+                        {
+                          "text": "Found 4 SVG elements and 0 canvas elements\n"
+                        },
+                        {
+                          "text": "✅ Test 4 Passed: Dashboard displays real data\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T16:14:21.509Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bcd2345509a568339991-c2368a8f3b676b5c3f52",
+              "file": "critical-features.spec.js",
+              "line": 211,
+              "column": 3
+            },
+            {
+              "title": "Test 5: Navigation - Verify all 5 pages are accessible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11758,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Starting Test 5: Navigation\n"
+                        },
+                        {
+                          "text": "\nNavigating to Report (/)...\n"
+                        },
+                        {
+                          "text": "  Current URL: http://localhost:5175/\n"
+                        },
+                        {
+                          "text": "  ✅ Report page accessible\n"
+                        },
+                        {
+                          "text": "\nNavigating to Track (/track)...\n"
+                        },
+                        {
+                          "text": "  Current URL: http://localhost:5175/track\n"
+                        },
+                        {
+                          "text": "  ✅ Track page accessible\n"
+                        },
+                        {
+                          "text": "\nNavigating to Heatmap (/heatmap)...\n"
+                        },
+                        {
+                          "text": "  Current URL: http://localhost:5175/heatmap\n"
+                        },
+                        {
+                          "text": "  ✅ Heatmap page accessible\n"
+                        },
+                        {
+                          "text": "\nNavigating to Route (/route)...\n"
+                        },
+                        {
+                          "text": "  Current URL: http://localhost:5175/route\n"
+                        },
+                        {
+                          "text": "  ✅ Route page accessible\n"
+                        },
+                        {
+                          "text": "\nNavigating to Dashboard (/dashboard)...\n"
+                        },
+                        {
+                          "text": "  Current URL: http://localhost:5175/dashboard\n"
+                        },
+                        {
+                          "text": "  ✅ Dashboard page accessible\n"
+                        },
+                        {
+                          "text": "\n✅ Test 5 Passed: All pages accessible\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T16:14:24.399Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bcd2345509a568339991-d3688c6821333664dabe",
+              "file": "critical-features.spec.js",
+              "line": 260,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-19T16:14:07.314Z",
+    "duration": 28964.047,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
