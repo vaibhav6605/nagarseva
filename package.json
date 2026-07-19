@@ -25,5 +25,8 @@
     "postcss": "^8.4.32",
     "tailwindcss": "^3.3.6",
     "vite": "^8.1.5"
+  },
+  "config": {
+    "npm_config_legacy_peer_deps": true
   }
 }
